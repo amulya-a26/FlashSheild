@@ -7,7 +7,9 @@
   "scripts": {
     "start": "node src/server.js",
     "test": "node --test \"test/**/*.test.js\"",
-    "demo:boundary": "node scripts/boundaryDemo.js"
+    "demo:boundary": "node scripts/boundaryDemo.js",
+    "benchmark": "node scripts/benchmark.js"
+
   },
   "license": "ISC"
 }

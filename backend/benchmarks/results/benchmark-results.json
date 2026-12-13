@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-13T06:31:21.392Z",
+  "settings": {
+    "requestCount": 20000,
+    "clientCount": 50,
+    "limit": 100,
+    "windowMs": 1000,
+    "rounds": 5,
+    "warmupRequests": 5000
+  },
+  "results": [
+    {
+      "algorithm": "fixed-window",
+      "totalRequests": 20000,
+      "allowedRequests": 10000,
+      "blockedRequests": 10000,
+      "medianExecutionTimeMs": 6.594,
+      "throughputRps": 3033060,
+      "memoryDeltaBytes": -98432
+    },
+    {
+      "algorithm": "sliding-window",
+      "totalRequests": 20000,
+      "allowedRequests": 9950,
+      "blockedRequests": 10050,
+      "medianExecutionTimeMs": 21.226,
+      "throughputRps": 942241,
+      "memoryDeltaBytes": -370672
+    },
+    {
+      "algorithm": "token-bucket",
+      "totalRequests": 20000,
+      "allowedRequests": 14950,
+      "blockedRequests": 5050,
+      "medianExecutionTimeMs": 5.038,
+      "throughputRps": 3969829,
+      "memoryDeltaBytes": -710872
+    }
+  ]
+}
