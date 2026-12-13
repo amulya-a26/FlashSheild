@@ -1,0 +1,13 @@
+{
+  "name": "flashshield-backend",
+  "version": "1.0.0",
+  "description": "FlashShield / ApiRateManager backend: Fixed Window, Sliding Window, Token Bucket (zero dependencies)",
+  "main": "src/server.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/**/*.test.js\"",
+    "demo:boundary": "node scripts/boundaryDemo.js"
+  },
+  "license": "ISC"
+}
